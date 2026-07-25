@@ -115,7 +115,3 @@ docker compose down -v    # stop AND wipe all stored data
 | `DATABASE_URL` / `REDIS_URL` / `QDRANT_URL` | Auto-overridden inside Docker to point at the containerized services |
 
 ---
-
-## 📄 License
-
-_Add your license here._
